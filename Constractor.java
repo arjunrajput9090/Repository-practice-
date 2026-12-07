@@ -78,7 +78,7 @@
 
 class Constractor{
 	public static void main(String [] args){
-	String s = "hallo Ansh1 ";
+	String s = "hallo Ansh1 pndey ";
 	System.out.println(s);
 		
 }
