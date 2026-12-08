@@ -80,6 +80,9 @@ class Constractor{
 	public static void main(String [] args){
 	String s = "hallo Ansh1 pndey ";
 	System.out.println(s);
+	String s1 = "hallo arjun rajput ";
+	System.out.println(s1);
+
 		
 }
 }
